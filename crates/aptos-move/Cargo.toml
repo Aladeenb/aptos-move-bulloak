@@ -1,0 +1,34 @@
+[package]
+name = "bulloak-aptos-move"
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+edition.workspace = true
+readme = "./README.md"
+repository.workspace = true
+homepage.workspace = true
+documentation.workspace = true
+description.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+bulloak-syntax.workspace = true
+
+anyhow.workspace = true
+solang-forge-fmt.workspace = true
+indexmap.workspace = true
+once_cell.workspace = true
+owo-colors.workspace = true
+regex.workspace = true
+solang-parser.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+pretty_assertions.workspace = true
+tempfile = "3.19.1"
+
+[lints]
+workspace = true
