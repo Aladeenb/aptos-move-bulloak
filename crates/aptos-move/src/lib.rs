@@ -1,13 +1,12 @@
-//! A `bulloak` backend for Foundry tests.
+//! A `bulloak` backend for Aptos Move tests.
 //!
-//! `bulloak-foundry` provides an implementation of turning a `bulloak-syntax`
-//! AST into a `.t.sol` file containing scaffolded and ready-to-run Foundry
-//! tests.
+//! `bulloak-aptos-move` turns a `bulloak-syntax` AST into a `#[test_only]`
+//! Move module with one `#[test]` function per branch. See [`aptos`].
 //!
-//! It also includes the implementation of a system to check that tests
-//! correspond to a spec in the form of a `.tree`. This implementation allows
-//! for defining rules to be checked, which may be automatically fixed.
+//! The other modules are still the Solidity code copied from
+//! `bulloak-foundry`. They will be replaced as the Move backend grows.
 
+pub mod aptos;
 pub mod check;
 pub mod config;
 pub mod constants;
