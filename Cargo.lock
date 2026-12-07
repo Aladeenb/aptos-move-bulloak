@@ -435,6 +435,25 @@ dependencies = [
 ]
 
 [[package]]
+name = "bulloak-aptos-move"
+version = "0.9.2"
+dependencies = [
+ "anyhow",
+ "bulloak-syntax",
+ "indexmap",
+ "once_cell",
+ "owo-colors",
+ "pretty_assertions",
+ "regex",
+ "serde",
+ "solang-forge-fmt",
+ "solang-parser",
+ "tempfile",
+ "thiserror",
+ "toml",
+]
+
+[[package]]
 name = "bulloak-foundry"
 version = "0.9.2"
 dependencies = [

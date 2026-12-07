@@ -11,25 +11,27 @@
 
 # bulloak
 
-A Solidity test generator based on the
+Aptos Move test generator based on the
 [Branching Tree Technique](https://twitter.com/PaulRBerg/status/1682346315806539776).
 
-- [Installation](#installation)
-  - [VSCode](#vscode)
-- [Usage](#usage)
-  - [`bulloak scaffold`](#scaffold-solidity-files)
-  - [`bulloak check`](#check-that-your-code-and-spec-match)
-    - [Rules](#rules)
-  - [Compiler Errors](#compiler-errors)
-- [Trees](#trees)
-  - [Terminology](#terminology)
-  - [Spec](#spec)
-- [Output](#output)
-- [Examples](#examples)
-- [Contributing](#contributing)
-- [Publishing](#publishing)
-- [Supported By](#supported-by)
-- [License](#license)
+- [bulloak](#bulloak)
+  - [Installation](#installation)
+    - [VSCode](#vscode)
+  - [Usage](#usage)
+    - [Scaffold Solidity Files](#scaffold-solidity-files)
+    - [Check That Your Code And Spec Match](#check-that-your-code-and-spec-match)
+      - [Rules](#rules)
+    - [Compiler Errors](#compiler-errors)
+  - [Trees](#trees)
+    - [Terminology](#terminology)
+    - [Spec](#spec)
+  - [Output](#output)
+  - [Duplicate titles and name disambiguation](#duplicate-titles-and-name-disambiguation)
+  - [Examples](#examples)
+  - [Contributing](#contributing)
+  - [Publishing](#publishing)
+  - [Supported By](#supported-by)
+  - [License](#license)
 
 <!-- prettier-ignore -->
 > [!WARNING]
